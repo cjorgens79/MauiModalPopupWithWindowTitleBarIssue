@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiModalPopupIssue.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+
+            <Label Text="Step 1: Click button below to open the modal prompt and choose any option!" Style="{StaticResource Headline}" />
+
+            <Button x:Name="CounterBtn" Text="Click me" Clicked="OnOpenSecondWindow_Clicked" HorizontalOptions="Fill" />
+
+            <Label Text="Step 2: Click the [X] to close the application and see the crash!" Style="{StaticResource Headline}" Margin="0, 32" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
